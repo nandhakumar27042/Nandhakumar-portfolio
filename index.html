@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nandhakumar G — Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Nandhakumar G, Java Full Stack Developer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Loader ===== -->
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span>N</span><span>G</span>
+  </div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ===== Cursor Glow ===== -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== Scroll progress ===== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===== Navbar ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">NG<span class="logo-dot">.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+      <a href="#certificates" class="nav-link" data-section="certificates">Certificates</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="assets/resume/Nandhakumar_G_Resume.pdf" download class="btn btn-sm btn-primary nav-cta">Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Mobile Menu ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link" data-section="home">Home</a>
+  <a href="#about" class="mobile-link" data-section="about">About</a>
+  <a href="#education" class="mobile-link" data-section="education">Education</a>
+  <a href="#skills" class="mobile-link" data-section="skills">Skills</a>
+  <a href="#projects" class="mobile-link" data-section="projects">Projects</a>
+  <a href="#experience" class="mobile-link" data-section="experience">Experience</a>
+  <a href="#certificates" class="mobile-link" data-section="certificates">Certificates</a>
+  <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+</div>
+
+<main>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <span class="floating-icon fi-1"><i class="fa-brands fa-java"></i></span>
+      <span class="floating-icon fi-2"><i class="fa-solid fa-database"></i></span>
+      <span class="floating-icon fi-3"><i class="fa-brands fa-html5"></i></span>
+      <span class="floating-icon fi-4"><i class="fa-brands fa-js"></i></span>
+      <span class="floating-icon fi-5"><i class="fa-brands fa-git-alt"></i></span>
+      <span class="floating-icon fi-6"><i class="fa-solid fa-code"></i></span>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Hello, I'm</p>
+        <h1 class="hero-name">Nandhakumar G</h1>
+        <h2 class="hero-typing">
+          <span id="typedText"></span><span class="cursor-blink">|</span>
+        </h2>
+        <p class="hero-desc">
+          A passionate Java Full Stack Developer interested in building scalable web
+          applications using Java, Spring Boot, SQL and modern web technologies. I enjoy
+          solving real-world problems and continuously improving my development skills.
+        </p>
+
+        <div class="hero-actions">
+          <a href="assets/resume/Nandhakumar_G_Resume.pdf" download class="btn btn-primary">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <i class="fa-solid fa-diagram-project"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fa-solid fa-envelope"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/nandha27" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="mailto:nandhakumarit46@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <div class="hero-image-ring"></div>
+        <div class="hero-image-frame">
+          <img src="assets/images/profile.jpg" alt="Nandhakumar G">
+        </div>
+        <div class="hero-badge hero-badge-1"><i class="fa-brands fa-java"></i> Java</div>
+        <div class="hero-badge hero-badge-2"><i class="fa-solid fa-layer-group"></i> Full Stack</div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <p class="section-tag">01 — About Me</p>
+      <h2 class="section-title">Get to know me</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card glass reveal">
+        <div class="about-photo">
+      <img src="assets/images/profile.jpg" alt="Nandhakumar G">       
+ </div>
+        <h3>Nandhakumar G</h3>
+        <p class="about-role">Java Full Stack Developer</p>
+
+        <ul class="about-info">
+          <li><i class="fa-solid fa-graduation-cap"></i> B.Tech Information Technology</li>
+          <li><i class="fa-solid fa-building-columns"></i> Anjalai Ammal Mahalingam Engineering College</li>
+          <li><i class="fa-solid fa-location-dot"></i> Tiruvarur, Tamil Nadu, India</li>
+          <li><i class="fa-solid fa-language"></i> Tamil (Native), English (Professional)</li>
+        </ul>
+      </div>
+
+      <div class="about-text reveal">
+        <h3>Career Objective</h3>
+        <p>
+          I'm an enthusiastic and eager fresher ready to dive into the world of software
+          development. Skilled in Java, MySQL, HTML, CSS and JavaScript, with hands-on
+          exposure gained through a real-world internship and academic projects.
+        </p>
+        <p>
+          I'm a quick learner with a strong passion for coding, problem-solving and building
+          real-world applications — currently seeking an entry-level Software / Java
+          Developer role where I can learn, contribute and grow alongside a great team.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-box">
+            <h4 class="stat-num" data-count="7.81" data-decimal="1">0</h4>
+            <p>CGPA out of 10</p>
+          </div>
+          <div class="stat-box">
+            <h4 class="stat-num" data-count="3">0</h4>
+            <p>Projects Built</p>
+          </div>
+          <div class="stat-box">
+            <h4 class="stat-num" data-count="3">0</h4>
+            <p>Months Internship</p>
+          </div>
+          <div class="stat-box">
+            <h4 class="stat-num" data-count="5">0</h4>
+            <p>Certifications</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education Timeline ===== -->
+  <section class="section section-alt" id="education">
+    <div class="section-head reveal">
+      <p class="section-tag">02 — Education</p>
+      <h2 class="section-title">Academic Timeline</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">2022 – 2026</span>
+          <h3>B.Tech — Information Technology</h3>
+          <p>Anjalai Ammal Mahalingam Engineering College, Kovilvenni</p>
+          <span class="timeline-score">CGPA: 7.81 / 10</span>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">2022</span>
+          <h3>Higher Secondary (Class XII)</h3>
+          <p>Swami Dayananda Matric HSS, Manjakkudi</p>
+          <span class="timeline-score">Percentage: 80%</span>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <span class="timeline-year">2020</span>
+          <h3>SSLC (Class X)</h3>
+          <p>Swami Dayananda Matric HSS, Manjakkudi</p>
+          <span class="timeline-score">Percentage: 68%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <p class="section-tag">03 — Skills</p>
+      <h2 class="section-title">What I Work With</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card glass reveal">
+        <div class="skill-card-head"><i class="fa-solid fa-code"></i><h3>Programming</h3></div>
+        <div class="skill-bar"><span>Java</span><div class="bar"><div class="bar-fill" data-width="88"></div></div></div>
+        <div class="skill-bar"><span>SQL</span><div class="bar"><div class="bar-fill" data-width="80"></div></div></div>
+        <div class="skill-bar"><span>JavaScript</span><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <div class="skill-card-head"><i class="fa-solid fa-display"></i><h3>Frontend</h3></div>
+        <div class="skill-bar"><span>HTML5</span><div class="bar"><div class="bar-fill" data-width="90"></div></div></div>
+        <div class="skill-bar"><span>CSS3</span><div class="bar"><div class="bar-fill" data-width="85"></div></div></div>
+        <div class="skill-bar"><span>JavaScript</span><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <div class="skill-card-head"><i class="fa-solid fa-server"></i><h3>Backend</h3></div>
+        <div class="skill-bar"><span>Core Java</span><div class="bar"><div class="bar-fill" data-width="85"></div></div></div>
+        <div class="skill-bar"><span>JDBC / Servlet</span><div class="bar"><div class="bar-fill" data-width="70"></div></div></div>
+        <div class="skill-bar"><span>Spring Boot</span><div class="bar"><div class="bar-fill" data-width="60"></div></div></div>
+      </div>
+
+      <div class="skill-card glass reveal">
+        <div class="skill-card-head"><i class="fa-solid fa-database"></i><h3>Database</h3></div>
+        <div class="skill-bar"><span>MySQL</span><div class="bar"><div class="bar-fill" data-width="82"></div></div></div>
+        <div class="skill-bar"><span>Query Design</span><div class="bar"><div class="bar-fill" data-width="78"></div></div></div>
+      </div>
+
+      <div class="skill-card glass reveal wide">
+        <div class="skill-card-head"><i class="fa-solid fa-toolbox"></i><h3>Tools</h3></div>
+        <div class="tool-chips">
+          <span class="chip"><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span class="chip"><i class="fa-brands fa-github"></i> GitHub</span>
+          <span class="chip"><i class="fa-solid fa-code"></i> VS Code</span>
+          <span class="chip"><i class="fa-solid fa-laptop-code"></i> Eclipse</span>
+          <span class="chip"><i class="fa-solid fa-paper-plane"></i> Postman</span>
+          <span class="chip"><i class="fa-solid fa-database"></i> MySQL Workbench</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section section-alt" id="projects">
+    <div class="section-head reveal">
+      <p class="section-tag">04 — Projects</p>
+      <h2 class="section-title">Things I've Built</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card glass reveal featured">
+        <div class="project-top">
+          <span class="project-icon"><i class="fa-solid fa-industry"></i></span>
+          <div class="project-links">
+            <a href="#" class="icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Automobile Production Data Security &amp; Workflow Optimization</h3>
+        <p class="project-sub">Final Year Project</p>
+        <p class="project-desc">
+          A full-stack system that secures automobile production data using role-based access
+          control, restricting visibility based on user roles, while automating workflow
+          tracking to monitor every production stage in real time.
+        </p>
+        <div class="project-tags">
+          <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="project-modules">
+          <span class="module-chip">Admin</span>
+          <span class="module-chip">Design Team</span>
+          <span class="module-chip">QC Team</span>
+          <span class="module-chip">Analytics Team</span>
+          <span class="module-chip">Testing Team</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal">
+        <div class="project-top">
+          <span class="project-icon"><i class="fa-solid fa-book"></i></span>
+          <div class="project-links">
+            <a href="#" class="icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Library Management System</h3>
+        <p class="project-sub">Full-Stack Web App</p>
+        <p class="project-desc">
+          Manages book issue and return workflows with user registration and authentication,
+          backed by relational database tables and complete CRUD functionality with
+          form validation for error-free operations.
+        </p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JS</span><span>Java</span><span>MySQL</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal">
+        <div class="project-top">
+          <span class="project-icon"><i class="fa-solid fa-users"></i></span>
+          <div class="project-links">
+            <a href="#" class="icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Employee Management System</h3>
+        <p class="project-sub">Java + MySQL CRUD Application</p>
+        <p class="project-desc">
+          A desktop-style CRUD application to manage employee records — add, update,
+          search and remove staff details, backed by a structured MySQL schema.
+        </p>
+        <div class="project-tags">
+          <span>Java</span><span>MySQL</span><span>JDBC</span>
+        </div>
+      </article>
+
+      <article class="project-card glass reveal">
+        <div class="project-top">
+          <span class="project-icon"><i class="fa-solid fa-building-columns"></i></span>
+          <div class="project-links">
+            <a href="#" class="icon-link" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="icon-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <h3>Bank Management System</h3>
+        <p class="project-sub">Core Java OOP Application</p>
+        <p class="project-desc">
+          A console-based banking simulation demonstrating core object-oriented principles,
+          Collections framework usage and robust exception handling for safe transactions.
+        </p>
+        <div class="project-tags">
+          <span>Java OOP</span><span>Collections</span><span>Exception Handling</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <p class="section-tag">05 — Experience</p>
+      <h2 class="section-title">Internship &amp; Training</h2>
+    </div>
+
+    <div class="experience-card glass reveal">
+      <div class="experience-icon"><i class="fa-solid fa-briefcase"></i></div>
+      <div class="experience-body">
+        <div class="experience-heading">
+          <h3>Full Stack Developer Intern</h3>
+          <span class="experience-date">Jan 2026 – Mar 2026</span>
+        </div>
+        <p class="experience-company">Gradtwin Services (OPC) Pvt. Ltd.</p>
+        <ul>
+          <li>Completed an internship in the Full Stack Developer – Java domain, working on real-time assignments and achieving a <strong>"Par Excellence"</strong> performance rating.</li>
+          <li>Developed and tested Java-based modules, contributing to application logic, debugging and end-to-end workflows.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Certificates ===== -->
+  <section class="section section-alt" id="certificates">
+    <div class="section-head reveal">
+      <p class="section-tag">06 — Certificates</p>
+      <h2 class="section-title">Certifications</h2>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card glass reveal">
+        <i class="fa-brands fa-java"></i>
+        <h4>Java Software Developer</h4>
+        <p>Infosys Foundation Finishing School / ICT Academy</p>
+        <span class="cert-meta">Grade A+ · Dec 2025</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <i class="fa-solid fa-database"></i>
+        <h4>SQL Fundamentals</h4>
+        <p>Relational database design &amp; queries</p>
+      </div>
+      <div class="cert-card glass reveal">
+        <i class="fa-brands fa-html5"></i>
+        <h4>HTML &amp; CSS</h4>
+        <p>Modern responsive web layouts</p>
+      </div>
+      <div class="cert-card glass reveal">
+        <i class="fa-brands fa-js"></i>
+        <h4>JavaScript</h4>
+        <p>ES6+ scripting fundamentals</p>
+      </div>
+      <div class="cert-card glass reveal">
+        <i class="fa-brands fa-git-alt"></i>
+        <h4>Git &amp; GitHub</h4>
+        <p>Version control &amp; collaboration</p>
+      </div>
+    </div>
+
+    <div class="achievements reveal">
+      <h3>Achievements</h3>
+      <div class="achievement-grid">
+        <div class="achievement-item">
+          <i class="fa-solid fa-puzzle-piece"></i>
+          <p>Consistent problem solving practice across Java &amp; SQL</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fa-solid fa-diagram-project"></i>
+          <p>Delivered 3+ mini &amp; full-stack academic projects</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fa-solid fa-award"></i>
+          <p>"Par Excellence" rating during internship</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fa-solid fa-book-open-reader"></i>
+          <p>Continuous self-learning in Full Stack development</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Resume ===== -->
+  <section class="section resume-section" id="resume">
+    <div class="resume-card glass reveal">
+      <div class="resume-text">
+        <h2>Want the full picture?</h2>
+        <p>Download my resume for a complete overview of my education, skills, and experience.</p>
+      </div>
+      <div class="resume-actions">
+        <a href="assets/resume/Nandhakumar_G_Resume.pdf" download class="btn btn-primary">
+          <i class="fa-solid fa-file-arrow-down"></i> Download Resume PDF
+        </a>
+        <a href="assets/resume/Nandhakumar_G_Resume.pdf" target="_blank" class="btn btn-outline">
+          <i class="fa-solid fa-eye"></i> Open Resume
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section section-alt" id="contact">
+    <div class="section-head reveal">
+      <p class="section-tag">07 — Contact</p>
+      <h2 class="section-title">Let's Work Together</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="contact-lead">Have an opportunity, a project, or just want to say hello? My inbox is always open.</p>
+
+        <a href="mailto:nandhakumarit46@gmail.com" class="contact-row">
+          <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+          <span><small>Email</small>nandhakumarit46@gmail.com</span>
+        </a>
+        <a href="tel:+918248788582" class="contact-row">
+          <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+          <span><small>Phone</small>+91 82487 88582</span>
+        </a>
+        <div class="contact-row">
+          <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+          <span><small>Location</small>Tiruvarur, Tamil Nadu, India</span>
+        </div>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-row">
+          <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+          <span><small>GitHub</small>github.com/nandhakumar</span>
+        </a>
+        <a href="https://linkedin.com/in/nandha27" target="_blank" rel="noopener" class="contact-row">
+          <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+          <span><small>LinkedIn</small>linkedin.com/in/nandha27</span>
+        </a>
+      </div>
+
+      <form class="contact-form glass reveal" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="name" name="name" required placeholder=" ">
+          <label for="name">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" required placeholder=" ">
+          <label for="email">Your Email</label>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" required placeholder=" ">
+          <label for="subject">Subject</label>
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" required placeholder=" " rows="5"></textarea>
+          <label for="message">Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo">NG<span class="logo-dot">.</span></a>
+    <p>© 2026 Nandhakumar G. All rights reserved.</p>
+    <p class="footer-made">Made with <i class="fa-solid fa-heart"></i> using HTML, CSS &amp; JavaScript</p>
+    <div class="footer-socials">
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://linkedin.com/in/nandha27" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:nandhakumarit46@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Back to top ===== -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
